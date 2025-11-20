@@ -1,0 +1,28 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "Credits to https://steamcommunity.com/sharedfiles/filedetails/?id=3012503540 (AKA Cyber Ultrakill) for inspiration.\n\nAssets have been re-designed and modified to suit the aesthetic a little better.",
+	"file" : "scene.json",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0.98431 0.03922 0.03922"
+			}
+		}
+	},
+	"preview" : "preview.jpg",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Game" ],
+	"title" : "Cyber Ultrakill V.2 Minimal Glow",
+	"type" : "scene",
+	"version" : 3,
+	"visibility" : "public",
+	"workshopid" : "3609197014",
+	"workshopurl" : "steam://url/CommunityFilePage/3609197014"
+}

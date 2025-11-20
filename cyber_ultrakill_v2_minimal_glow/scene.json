@@ -1,0 +1,123 @@
+{
+	"camera" : 
+	{
+		"center" : "-0.85333 0.00000 -1.00000",
+		"eye" : "-0.85333 0.00000 0.00000",
+		"up" : "0.00000 1.00000 0.00000"
+	},
+	"general" : 
+	{
+		"ambientcolor" : "0.30000 0.30000 0.30000",
+		"bloom" : false,
+		"bloomhdrfeather" : 0.1,
+		"bloomhdriterations" : 8,
+		"bloomhdrscatter" : 1.619,
+		"bloomhdrstrength" : 2.0,
+		"bloomhdrthreshold" : 1.0,
+		"bloomstrength" : 2.0,
+		"bloomthreshold" : 0.64999998,
+		"bloomtint" : "1.00000 1.00000 1.00000",
+		"camerafade" : true,
+		"cameraparallax" : false,
+		"cameraparallaxamount" : 0.5,
+		"cameraparallaxdelay" : 0.1,
+		"cameraparallaxmouseinfluence" : 0.5,
+		"camerapreview" : true,
+		"camerashake" : false,
+		"camerashakeamplitude" : 0.5,
+		"camerashakeroughness" : 1.0,
+		"camerashakespeed" : 3.0,
+		"clearcolor" : "0.70000 0.70000 0.70000",
+		"clearenabled" : true,
+		"farz" : 10000.0,
+		"fov" : 50.0,
+		"gravitydirection" : "0.00000 -1.00000 0.00000",
+		"gravitystrength" : 1.0,
+		"hdr" : false,
+		"nearz" : 0.0099999998,
+		"orthogonalprojection" : 
+		{
+			"height" : 768,
+			"width" : 1366
+		},
+		"perspectiveoverridefov" : 90.0,
+		"skylightcolor" : "0.30000 0.30000 0.30000",
+		"winddirection" : "0.70700 0.70700 0.00000",
+		"windenabled" : false,
+		"windstrength" : 1.0,
+		"zoom" : 1.0
+	},
+	"objects" : 
+	[
+		{
+			"castshadow" : false,
+			"clampuvs" : true,
+			"disablepropagation" : false,
+			"id" : 114,
+			"image" : "models/Pure Black.json",
+			"name" : "Pure Black",
+			"origin" : "680.00000 380.00000 0.00000",
+			"scale" : "2.20000 1.80000 1.00000",
+			"size" : "640.00000 432.00000"
+		},
+		{
+			"castshadow" : false,
+			"clampuvs" : true,
+			"disablepropagation" : false,
+			"id" : 46,
+			"image" : "models/Asset 3 v2.json",
+			"name" : "Asset 3 v2",
+			"origin" : "679.65918 384.00000 0.00000",
+			"size" : "1486.00000 836.00000"
+		},
+		{
+			"castshadow" : false,
+			"clampuvs" : true,
+			"disablepropagation" : false,
+			"id" : 22,
+			"image" : "models/Asset 1.json",
+			"name" : "Asset 1",
+			"origin" : "683.00000 384.00000 0.00000",
+			"scale" : "0.70000 0.70000 -1.00000",
+			"size" : "1468.00000 988.00000"
+		},
+		{
+			"castshadow" : false,
+			"clampuvs" : true,
+			"colorBlendMode" : 24,
+			"disablepropagation" : false,
+			"effects" : 
+			[
+				{
+					"file" : "effects/shimmer/effect.json",
+					"id" : 38,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"ui_editor_properties_brightness" : 5,
+								"ui_editor_properties_color" : "1 1 1",
+								"ui_editor_properties_delay" : 2.5,
+								"ui_editor_properties_direction" : 1.9153914,
+								"ui_editor_properties_granularity" : 1.0,
+								"ui_editor_properties_offset" : 0.0,
+								"ui_editor_properties_speed" : 1.0
+							},
+							"id" : 39
+						}
+					],
+					"visible" : true
+				}
+			],
+			"id" : 124,
+			"image" : "models/Asset 2.json",
+			"name" : "Asset 2",
+			"origin" : "667.40332 400.00000 0.00000",
+			"scale" : "0.60000 0.60000 1.00000",
+			"size" : "850.00000 582.00000"
+		}
+	],
+	"version" : 5
+}
