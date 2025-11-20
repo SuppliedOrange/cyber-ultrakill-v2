@@ -6,6 +6,7 @@
 
 > Preview with my window manager covering some part of it
 ![alt text](./readme_images/cyberv2wm.png)
+
 > Preview from the wallpaper engine editor
 ![alt text](./readme_images/cyberv2editor.png)
 
@@ -15,6 +16,7 @@
 
 > Preview with my window manager covering some part of it
 ![alt text](./readme_images/cyberv2minimalwm.png)
+
 > Preview from the wallpaper engine editor
 ![alt text](./readme_images/cyberv2minimaleditor.png)
 
